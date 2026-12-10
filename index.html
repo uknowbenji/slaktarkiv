@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#ebe5db">
+<title>Släktarkiv</title>
+<style>
+  @font-face { font-family: "CloeteHand"; src: url("./assets/fondamento_italic.woff") format("woff"); font-style: italic; font-display: block; }
+  @font-face { font-family: "PaperSerif"; src: url("./assets/eb_garamond_regular.woff") format("woff"); font-style: normal; font-display: block; }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { min-height: 100dvh; background: #ebe5db; color: #110f0d; font-family: "PaperSerif", Georgia, serif; -webkit-font-smoothing: antialiased; }
+  .wrap { min-height: 100dvh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 48px 20px; text-align: center; position: relative; }
+  .orn { position: fixed; pointer-events: none; mix-blend-mode: multiply; opacity: 0.82; width: clamp(96px, 14vw, 190px); height: auto; }
+  .tl { top: 12px; left: 12px; } .tr { top: 12px; right: 12px; transform: scaleX(-1); }
+  .bl { bottom: 12px; left: 12px; } .br { bottom: 12px; right: 12px; transform: scaleX(-1); }
+  .kicker { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; font-size: 10px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: #6b6155; margin-bottom: 14px; }
+  h1 { font-family: "CloeteHand", Georgia, serif; font-style: italic; font-weight: 400; font-size: clamp(32px, 6vw, 48px); margin-bottom: 36px; color: #110f0d; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 22px; width: 100%; max-width: 740px; }
+  .card { background: #f2ede4; padding: 34px 28px 30px; text-decoration: none; color: inherit; border: 1px solid rgba(17,15,13,0.10); box-shadow: 0 12px 36px rgba(24,20,14,0.08); transition: transform 180ms ease, box-shadow 180ms ease; display: flex; flex-direction: column; gap: 12px; align-items: center; }
+  .card:hover { transform: translateY(-3px); box-shadow: 0 18px 46px rgba(24,20,14,0.14); }
+  .ctitle { width: 92%; max-width: 280px; height: auto; mix-blend-mode: multiply; margin-bottom: 4px; }
+  .cmeta { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; font-size: 10px; font-weight: 600; letter-spacing: 0.16em; color: #9c3320; text-transform: uppercase; }
+  .cdesc { font-size: 16.5px; line-height: 1.5; color: #3c352d; }
+  .clinks { margin-top: 8px; display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
+  .pill { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; font-size: 10px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; padding: 8px 14px; border-radius: 999px; border: 1px solid #110f0d; color: #110f0d; text-decoration: none; }
+  .pill.solid { background: #110f0d; color: #f2ede4; }
+</style>
+</head>
+<body>
+  <img class="orn tl" src="./assets/upper_hd.png" alt="">
+  <img class="orn tr" src="./assets/upper_hd.png" alt="">
+  <img class="orn bl" src="./assets/lower_hd.png" alt="">
+  <img class="orn br" src="./assets/lower_hd.png" alt="">
+  <main class="wrap">
+    <div class="kicker">ARKIV &middot; 2026</div>
+    <h1>Två Släktträd</h1>
+    <div class="grid">
+      <section class="card">
+        <img class="ctitle" src="./assets/title_wgy_sv.png" alt="Wall, Glenéus &amp; Yazidi Släktträd">
+        <div class="cmeta">14 generationer &middot; 104 personer &middot; ca 1570 till 2026</div>
+        <p class="cdesc">Från 1500-talets järnbruk i Värmland och Dalslands riksdagsmän till Solna, Wien 1966 och Menzel Temime.</p>
+        <div class="clinks">
+          <a class="pill solid" href="./wall-gleneus-yazidi/">Öppna släktträdet</a>
+          <a class="pill" href="./wall-gleneus-yazidi/?wrapped=1">Family Wrapped</a>
+        </div>
+      </section>
+      <section class="card">
+        <img class="ctitle" src="./assets/title_ja_sv.png" alt="Jakob &amp; Arnþórs Släktträd">
+        <div class="cmeta">38 generationer &middot; 338 personer &middot; ca 765 till 2026</div>
+        <p class="cdesc">Från Sogn, Borg och Hvalsey 1408 till Broddanes, Flatey och dagens generation. På svenska &amp; isländska.</p>
+        <div class="clinks">
+          <a class="pill solid" href="./jakob-arnthor/">Öppna (SV / IS)</a>
+          <a class="pill" href="./jakob-arnthor/?wrapped=1">Family Wrapped</a>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
