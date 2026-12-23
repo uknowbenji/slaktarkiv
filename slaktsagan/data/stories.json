@@ -1,0 +1,1398 @@
+{
+ "sv": {
+  "categories": [
+   {
+    "id": "all",
+    "label": "Alla"
+   },
+   {
+    "id": "paths",
+    "label": "Blodsband & Korskopplingar"
+   },
+   {
+    "id": "branches",
+    "label": "Nya Släktgrenar"
+   },
+   {
+    "id": "history",
+    "label": "Historia & Kultur"
+   },
+   {
+    "id": "dynasties",
+    "label": "Läkare, Musik & Eko"
+   }
+  ],
+  "items": [
+   {
+    "cat": "paths",
+    "num": "I",
+    "title": "Upp till 79 vägar till vikingatiden och 8 vägar till Hvalsey 1408",
+    "text": "När de nya 1800-talsgrenarna och de ingifta släktlinjerna flätas samman visar exakt matematisk grafanalys hela 14 skilda blodsband från landnamstidens Björn 'buna', Gissur 'hvíti' (år 1000) och biskop Ísleifur (1056) ner till Benjamin, Josef, Eva och Alice, 20 vägar till Daniel och Emil Svantesson och otroliga 79 vägar ner till Haukurs barnbarn på Hafstað-grenen. Bröllopet i Hvalsey kyrka på Grönland 1408 (den sista skriftliga källan från norröna Grönland) nås nu via hela 8 skilda vägar.",
+    "chain": [
+     {
+      "id": "bjorn_buna",
+      "label": "Björn buna (ca 765 · 14× till 79×)"
+     },
+     {
+      "id": "gissur_hviti",
+      "label": "Gissur hvíti (år 1000)"
+     },
+     {
+      "id": "thorsteinn_olafs",
+      "label": "Hvalsey 1408 (8×)"
+     },
+     {
+      "id": "benjamin",
+      "label": "Benjamin & kusinerna"
+     }
+    ],
+    "trace_mode": "lineage",
+    "trace_ids": [
+     "thorsteinn_olafs"
+    ],
+    "trace_label": "Tänd alla 8 vägar från Hvalsey 1408",
+    "primary_id": "thorsteinn_olafs"
+   },
+   {
+    "cat": "paths",
+    "num": "II",
+    "title": "Farfar Birgir, farmor Ásta och Einar Gunnarsson möts på medeltiden",
+    "text": "Genom nyöppnade folkräkningskedjor på Strandir, i Ólafsfjörður och i Vopnafjörður knyts nu alla tre far- och morföräldralinjerna samman i samma medeltida stamträd: Birgir Jakobsson och Marselína Ásta Arnþórsdóttir delar 86 dokumenterade förfäder (närmast Vatnsfjarðar-Kristín i 17:e led), Einar Gunnarsson och Ásta delar samma 86 förfäder, och Jakob Tryggvason och Ragnheiður Jónsdóttir möts 13 till 14 led bakåt hos Ragnheiður 'á rauðum sokkum'.",
+    "chain": [
+     {
+      "id": "vatnsfjardar_kristin",
+      "label": "Vatnsfjarðar-Kristín (~1385)"
+     },
+     {
+      "id": "loftur_riki",
+      "label": "Loftur 'ríki' (6× till 29×)"
+     },
+     {
+      "id": "birgir",
+      "label": "Birgir Jakobsson"
+     },
+     {
+      "id": "asta",
+      "label": "Ásta Arnþórsdóttir"
+     },
+     {
+      "id": "einar_g",
+      "label": "Einar Gunnarsson"
+     }
+    ],
+    "trace_mode": "multi",
+    "trace_ids": [
+     "vatnsfjardar_kristin",
+     "loftur_riki",
+     "birgir",
+     "asta",
+     "einar_g"
+    ],
+    "trace_label": "Visa den medeltida bron mellan grenarna",
+    "primary_id": "vatnsfjardar_kristin"
+   },
+   {
+    "cat": "branches",
+    "num": "III",
+    "title": "Svantesson & Hagberg: 83 svenska släktingar ner till 1762 i Värmland, Västergötland och Småland",
+    "text": "Genom Riksarkivets öppna kyrkböcker (Levene, Sparlösa, Ryssby, Borgvik, Värmskog, Bro och Sillerud), Dagens Nyheter och familjearkiv omfattar Mattias, Daniel och Emil Svantessons svenska gren nu 83 verifierade släktingar i åtta generationer: från KTH-doktorn Kjell Gustav Svantesson och Sophiahemmets rektor Marianne (f. Hagberg) bakåt till Gustaf Valfrid Svantesson, Pro Patria-medaljören Valfrid Svantesson (en av åtta syskon varav två utvandrade till Nordamerika) och Svante Andersson i Levene/Sparlösa, Johan August Karlsson i Ryssby i Småland, samt på Mariannes sida Borgvik, Vårvik i Dalsland och Sillerud i Värmland ända ner till Sven Svensson och Karin Larsdotter (ca 1762 till 1836) på Egenäs.",
+    "chain": [
+     {
+      "id": "svante_andersson",
+      "label": "Svante Andersson (Sparlösa)"
+     },
+     {
+      "id": "valfrid_svantesson",
+      "label": "Valfrid (1877 till 1955)"
+     },
+     {
+      "id": "kjell_gustav_svantesson",
+      "label": "Kjell & Marianne (f. Hagberg)"
+     },
+     {
+      "id": "mattias_s",
+      "label": "Mattias"
+     },
+     {
+      "id": "daniel_s",
+      "label": "Daniel & Emil"
+     }
+    ],
+    "trace_mode": "multi",
+    "trace_ids": [
+     "svante_andersson",
+     "brita_sofia_johansdotter",
+     "valfrid_svantesson",
+     "hilma_gustava_svantesson",
+     "gustav_v_svantesson",
+     "kjell_gustav_svantesson",
+     "marianne_birgitta_svantesson",
+     "johan_julius_hagberg",
+     "karl_johan_hagberg",
+     "mattias_s",
+     "daniel_s",
+     "emil_s"
+    ],
+    "trace_label": "Visa hela Svantesson- och Hagberg-grenen",
+    "primary_id": "valfrid_svantesson"
+   },
+   {
+    "cat": "branches",
+    "num": "IV",
+    "title": "Två isländska landslagskaptener i släkten: Aron Einar & Arnór Þór Gunnarsson",
+    "text": "Forskningen på Inga María Svantessons biologiske far Einar Gunnarsson (f. 1951 på Akureyri) öppnade 170 verifierade släktingar ner till 1100-talet. Einar är äldste son till köpmannen Gunnar Magnús Jónsson och därmed halvbror till handbollslegendaren Gunnar Magnús Malmquist ('Gunni Mall'), far till både Islands lagkapten i fotboll under EM 2016 och VM 2018 (Aron Einar Gunnarsson) och Islands lagkapten i handboll (Arnór Þór Gunnarsson), samt halvbror till den välkända radioprofilen Valdís Regína Gunnarsdóttir.",
+    "chain": [
+     {
+      "id": "gunnar_magnus_jonsson",
+      "label": "Gunnar Magnús (1933)"
+     },
+     {
+      "id": "einar_g",
+      "label": "Einar Gunnarsson"
+     },
+     {
+      "id": "gunnar_magnus_malmquist_g",
+      "label": "Gunni Mall"
+     },
+     {
+      "id": "aron_einar_g",
+      "label": "Aron Einar & Arnór Þór"
+     }
+    ],
+    "trace_mode": "multi",
+    "trace_ids": [
+     "gunnar_magnus_jonsson",
+     "einar_g",
+     "inga_maria",
+     "daniel_s",
+     "emil_s",
+     "gunnar_magnus_malmquist_g",
+     "aron_einar_g",
+     "arnor_thor_g",
+     "valdis_regina_g"
+    ],
+    "trace_label": "Visa Einar Gunnarssons och kaptenernas gren",
+    "primary_id": "aron_einar_g"
+   },
+   {
+    "cat": "branches",
+    "num": "V",
+    "title": "Roubineau-grenen i Frankrike och Bryssel: antikhistoriker och idrottsarv",
+    "text": "Genom förordet och dedikationen i Jean-Manuel Roubineaus nyutkomna Oxford University Press-bok Fists of Glory (oktober 2026) samt franska akademiska arkiv bekräftas hans far André Roubineau ('un authentique athlète') och lillebror Damien Roubineau ('my younger brother and first boxing partner'). Jean-Manuel (f. 1973, professor vid Rennes 2 och ULB i Bryssel, tilldelad Académie royale de Belgiques Prix Joseph Gantrelle 2026) och Ragnheiður B. Roubineau (direktör och protokollchef vid Europeiska unionens råd) förenar den franska och isländska grenen hos Eva och Alice.",
+    "chain": [
+     {
+      "id": "andre_roubineau",
+      "label": "André Roubineau"
+     },
+     {
+      "id": "damien_roubineau",
+      "label": "Damien Roubineau"
+     },
+     {
+      "id": "jean_manuel",
+      "label": "Jean-Manuel & Ragnheiður"
+     },
+     {
+      "id": "eva_r",
+      "label": "Eva & Alice"
+     }
+    ],
+    "trace_mode": "multi",
+    "trace_ids": [
+     "andre_roubineau",
+     "damien_roubineau",
+     "jean_manuel",
+     "ragnheidur_b",
+     "eva_r",
+     "alice_r"
+    ],
+    "trace_label": "Visa Roubineau-grenen på trädet",
+    "primary_id": "jean_manuel"
+   },
+   {
+    "cat": "branches",
+    "num": "VI",
+    "title": "Islands förste minister Hannes Hafstein, Einar Kvaran och kokboken från 1800",
+    "text": "Genom Hildur Hafstað (mor till Ragnheiður Hafstað och Þórkatla Hauksdóttir) öppnas en av Islands mest namnkunniga kultur- och ämbetsmannasläkter: ambassadören Sigurður Hersteinn Hafstað, Nobelnominerade författaren Einar Hjörleifsson Kvaran, Islands förste minister och nationalskald Hannes Hafstein (1861 till 1922), biskop Helgi Guðmundsson Thordersen, justitierådet Magnús Stephensen, Marta María Holter (författare till Islands första tryckta kokbok år 1800) och Islands förste inhemske stiftamtman Ólafur Stephensen (1731 till 1812).",
+    "chain": [
+     {
+      "id": "olafur_stephensen",
+      "label": "Stiftamtman Ólafur (1731)"
+     },
+     {
+      "id": "hannes_hafstein",
+      "label": "Hannes Hafstein (1861)"
+     },
+     {
+      "id": "einar_hjorleifsson_kvaran",
+      "label": "Einar Kvaran"
+     },
+     {
+      "id": "sigurdur_hersteinn_hafstad",
+      "label": "Ambassadör Sigurður"
+     },
+     {
+      "id": "hildur_hafstad",
+      "label": "Hildur Hafstað"
+     }
+    ],
+    "trace_mode": "multi",
+    "trace_ids": [
+     "olafur_stephensen",
+     "marta_maria_holter",
+     "helgi_gudmundsson_thordersen",
+     "hannes_hafstein",
+     "einar_hjorleifsson_kvaran",
+     "sigurdur_hersteinn_hafstad",
+     "hildur_hafstad",
+     "ragnheidur_hauks",
+     "thorkatla_hauks"
+    ],
+    "trace_label": "Visa Hafstað-, Hafstein- och Kvaran-grenen",
+    "primary_id": "hannes_hafstein"
+   },
+   {
+    "cat": "history",
+    "num": "VII",
+    "title": "Biskop Jón Arason (1550), Guðbrandsbiblía (1584) och 400 år av boktryckare",
+    "text": "Två av Islands mest centrala gestalter under 1500-talet kliver nu in på direkta förfäderslinjer: biskop Jón Arason (Islands siste katolske biskop, som införde landets första boktryckeri på Hólar och halshöggs 7 november 1550 med sönerna Ari och Björn) samt hans lutherske efterträdare biskop Guðbrandur Þorláksson som tryckte Guðbrandsbiblía 1584. Trehundra år senare förde Herbert Haraldssons förfäder boktryckararvet vidare i Reykjavík: Torfi Þorgrímsson (Félagsprentsmiðjan), Sigmundur Guðmundsson (första motordrivna pressen 1879) och Herbert Mackenzie Sigmundsson (Herbertsprent 1929).",
+    "chain": [
+     {
+      "id": "biskup_jon_arason",
+      "label": "Biskop Jón Arason (d. 1550)"
+     },
+     {
+      "id": "bishop_gudbrandur_thorlaksson",
+      "label": "Biskop Guðbrandur (1584)"
+     },
+     {
+      "id": "sigmundur_gudmundsson_prentari",
+      "label": "Sigmundur (1879)"
+     },
+     {
+      "id": "herbert_mackenzie_sigmundsson",
+      "label": "Herbertsprent (1929)"
+     },
+     {
+      "id": "herbert_h",
+      "label": "Herbert Haraldsson"
+     }
+    ],
+    "trace_mode": "multi",
+    "trace_ids": [
+     "biskup_jon_arason",
+     "ari_jonsson_logmadur",
+     "sera_bjorn_jonsson_melstadur",
+     "bishop_gudbrandur_thorlaksson",
+     "torfi_thorgrimsson_prentari",
+     "sigmundur_gudmundsson_prentari",
+     "herbert_mackenzie_sigmundsson",
+     "herbert_h"
+    ],
+    "trace_label": "Visa biskoparna och boktryckarna",
+    "primary_id": "bishop_gudbrandur_thorlaksson"
+   },
+   {
+    "cat": "history",
+    "num": "VIII",
+    "title": "Verklighetens Snæfríður Íslandssól, Guðrún frá Lundi, Fjallaskáld och Nonni",
+    "text": "Litteraturhistorien löper genom hela trädet: på farfar Birgirs Ólafsfjörður-linje finns Þórdís Jónsdóttir i Bræðratunga (1671 till 1741), den historiska förebilden för Halldór Laxness romanfigur Snæfríður Íslandssól i Íslandsklukkan. På Guðný Marías barns sida finns den älskade Dalalíf-författarinnan Guðrún frá Lundi och RÚV:s förste radiochef Jónas Þorbergsson, och på Einar Gunnarssons sida knyter Hallbjarnarstaða-Sveinn samman linjen med skalden Kristján Jónsson Fjallaskáld och barnboksförfattaren Jón Sveinsson ('Nonni').",
+    "chain": [
+     {
+      "id": "thordis_jonsdottir_braedratunga",
+      "label": "Þórdís ('Snæfríður', 1671)"
+     },
+     {
+      "id": "kristjan_jonsson_fjallaskald",
+      "label": "Fjallaskáld (1842)"
+     },
+     {
+      "id": "jon_sveinsson_nonni",
+      "label": "Nonni (1857)"
+     },
+     {
+      "id": "jonina_arnadottir",
+      "label": "Jónína (syster till Guðrún frá Lundi)"
+     }
+    ],
+    "trace_mode": "multi",
+    "trace_ids": [
+     "thordis_jonsdottir_braedratunga",
+     "kristjan_jonsson_fjallaskald",
+     "jon_sveinsson_nonni",
+     "jonina_arnadottir",
+     "jon_helgi_thorbergsson"
+    ],
+    "trace_label": "Visa de litterära gestalterna på trädet",
+    "primary_id": "thordis_jonsdottir_braedratunga"
+   },
+   {
+    "cat": "branches",
+    "num": "IX",
+    "title": "Under samma tak 1855: Staðarhóll, släktnamnet Flekkdal och danska Löve",
+    "text": "Folkräkningen 1855 på gården Staðarhóll i Dalasýsla avslöjar ett svindlande sammanträffande: där bodde tvåårige Sigmundur Guðmundsson (Herbert Haraldssons anfader) i exakt samma gårdshus som tolvåriga María Guðrún Marísdóttir (Marinó Flekkdal Einarssons anmoder), mer än ett sekel innan systrarna Hallfríður och Valgerður gifte sig med Herbert och Marinó. Samma folkräkningar löste även gåtan bakom namnet Flekkdal (efter gården Flekkudalur i Kjós) och kartlade 21 anor i den dansk-isländska släkten Löve (fyrvaktare, fyra präster i rad och botanikern Áskell Löve).",
+    "chain": [
+     {
+      "id": "sigmundur_gudmundsson_prentari",
+      "label": "Sigmundur (Staðarhóll 1855)"
+     },
+     {
+      "id": "maria_gudrun_marisdottir",
+      "label": "María Guðrún (Staðarhóll 1855)"
+     },
+     {
+      "id": "einar_jonsson_flekkudalur",
+      "label": "Flekkudalur i Kjós"
+     },
+     {
+      "id": "marino_e",
+      "label": "Marinó Flekkdal"
+     },
+     {
+      "id": "sophus_carl_love",
+      "label": "Släkten Löve"
+     }
+    ],
+    "trace_mode": "multi",
+    "trace_ids": [
+     "sigmundur_gudmundsson_prentari",
+     "maria_gudrun_marisdottir",
+     "einar_jonsson_flekkudalur",
+     "marino_e",
+     "herbert_h",
+     "laufey_elisabet_love",
+     "sophus_carl_love"
+    ],
+    "trace_label": "Visa Staðarhóll-, Flekkdal- och Löve-spåren",
+    "primary_id": "marino_e"
+   },
+   {
+    "cat": "dynasties",
+    "num": "X",
+    "title": "800 år av läkarkonst och vård: Hrafn, Kristnesspítali, Sophiahemmet och Karolinska",
+    "text": "En obruten medicinsk tråd sträcker sig över åtta sekler och två länder: från Islands förste dokumenterade kirurg Hrafn Sveinbjarnarson (~1200) och naturläkaren Ingjaldur Jónsson på Mýri (1793 till 1883) via skottdagssköterskan Hallfríður Brynjólfsdóttir (1918), översköterskan Valgerður Guðmundsdóttir, överläkaren Dr. Brynjar Valdimarsson vid Kristnesspítali, Sophiahemmets rektor Marianne Svantesson och läkaren Sverrir Bergmann fram till Birgir Jakobsson (sjukhusdirektör vid Karolinska Universitetssjukhuset och Islands Landlæknir).",
+    "chain": [
+     {
+      "id": "hrafn_sveinbj",
+      "label": "Hrafn (~1200)"
+     },
+     {
+      "id": "ingjaldur_jonsson_1793",
+      "label": "Ingjaldur (1793)"
+     },
+     {
+      "id": "hallfridur_b",
+      "label": "Hallfríður (1918)"
+     },
+     {
+      "id": "brynjar_valdimarsson",
+      "label": "Dr. Brynjar"
+     },
+     {
+      "id": "marianne_birgitta_svantesson",
+      "label": "Marianne Svantesson"
+     },
+     {
+      "id": "birgir",
+      "label": "Birgir Jakobsson"
+     }
+    ],
+    "trace_mode": "multi",
+    "trace_ids": [
+     "sveinbjorn_bard",
+     "hrafn_sveinbj",
+     "ingjaldur_jonsson_1793",
+     "hallfridur_b",
+     "valgerdur_g",
+     "brynjar_valdimarsson",
+     "marianne_birgitta_svantesson",
+     "sverrir_bergmann",
+     "birgir"
+    ],
+    "trace_label": "Visa läkar- och vårdkedjan på trädet",
+    "primary_id": "hrafn_sveinbj"
+   },
+   {
+    "cat": "dynasties",
+    "num": "XI",
+    "title": "1 100 år av skalder, operasångare och musikproducenter",
+    "text": "Från vikingaskalden Egill Skallagrímsson och Snorri Sturluson via 1400-talets Jón 'Maríuskáld', renässansskalden Staðarhóls-Páll, barockpoeten séra Stefán Ólafsson i Vallanes, 1800-talsförfattarinnan Guðbjörg på Broddanes och den italienskt utbildade tenoren Árni Jónsson rakt fram till musikerna och producenterna Sigfús Eiríkur Arnþórsson, Arnþór Birgisson och Benjamin Arnthorsson.",
+    "chain": [
+     {
+      "id": "egill_skallagrimsson",
+      "label": "Egill (~910)"
+     },
+     {
+      "id": "stadarhols_pall",
+      "label": "Staðarhóls-Páll"
+     },
+     {
+      "id": "arni_jonsson_songvari",
+      "label": "Tenoren Árni"
+     },
+     {
+      "id": "arnthor",
+      "label": "Arnþór"
+     },
+     {
+      "id": "benjamin",
+      "label": "Benjamin"
+     }
+    ],
+    "trace_mode": "multi",
+    "trace_ids": [
+     "egill_skallagrimsson",
+     "snorri_sturluson",
+     "jon_mariuskald",
+     "stadarhols_pall",
+     "gudbjorg_sigridur_j",
+     "arni_jonsson_songvari",
+     "sigfus_e",
+     "arnthor",
+     "benjamin"
+    ],
+    "trace_label": "Visa alla skalder & musiker i trädet",
+    "primary_id": "egill_skallagrimsson"
+   },
+   {
+    "cat": "paths",
+    "num": "XII",
+    "title": "Fem vägar till Jón 'ríki' på Mýri och de fyra dolda kusinbroarna",
+    "text": "Nyöppnade folkräkningar visar en femfaldig anförlust (5×) ner från storbonden Jón 'ríki' Halldórsson och Guðný Brandsdóttir på Mýri i Bárðardalur genom fyra olika barn. Samtidigt avslöjades inte mindre än fyra dolda kusin- och sysslinggiften i de direkta 1800-talsleden: Haukur & Nanna (1917), Jón & Helga (Látur), Jónas & Emelía (Steindyr) samt sysslingarna Grímur & Ragnheiður (Strandir) och Jakob & Anna (Hornbrekka).",
+    "chain": [
+     {
+      "id": "jon_riki_h",
+      "label": "Jón 'ríki' & Guðný (5×)"
+     },
+     {
+      "id": "ingjaldur_j",
+      "label": "Ingjaldur Jónsson"
+     },
+     {
+      "id": "haukur_i",
+      "label": "Haukur & Nanna"
+     },
+     {
+      "id": "arnthor_g",
+      "label": "Arnþór & María Helga"
+     }
+    ],
+    "trace_mode": "multi",
+    "trace_ids": [
+     "jon_riki_h",
+     "gudny_b_1734",
+     "helgi_jonsson",
+     "sigurveig_s",
+     "ingjaldur_j",
+     "haukur_i",
+     "nanna_g",
+     "arnthor_g",
+     "maria_h"
+    ],
+    "trace_label": "Visa 5×-anförlusten på Mýri",
+    "primary_id": "jon_riki_h"
+   },
+   {
+    "cat": "history",
+    "num": "XIII",
+    "title": "Lavaundret vid Reykjahlíð 1729 och Krosshús på Flatey á Skjálfanda",
+    "text": "Einar Jónsson och Guðrún Erlendsdóttir bodde på Reykjahlíð vid Mývatn under Mývatnseldarna (1724 till 1729) när glödande lava delade sig runt träkyrkan på Óbrynnishólmi. Två sekler senare fostrade Guðmundur Karl Jónsson och María Jónasdóttir åtta syskon på den lilla ön Flatey á Skjálfanda, med grenar till Akureyri, Västmannaöarna och Alltinget.",
+    "chain": [
+     {
+      "id": "einar_jonsson",
+      "label": "Reykjahlíð 1729"
+     },
+     {
+      "id": "gudmundur_karl",
+      "label": "Krosshús, Flatey"
+     },
+     {
+      "id": "marja_helga",
+      "label": "María Helga"
+     },
+     {
+      "id": "arnthor_g",
+      "label": "Arnþór Guðmundsson"
+     }
+    ],
+    "trace_mode": "multi",
+    "trace_ids": [
+     "einar_jonsson",
+     "gudrun_erlends",
+     "gudmundur_karl",
+     "maria_jonasdottir",
+     "marja_helga",
+     "arnthor_g"
+    ],
+    "trace_label": "Visa Reykjahlíð och Flatey på trädet",
+    "primary_id": "einar_jonsson"
+   },
+   {
+    "cat": "history",
+    "num": "XIV",
+    "title": "Alltinget år 1000, Ólöf ríkas sjökrig 1467 och Torsnesbrevet 1409",
+    "text": "Hövdingen Gissur 'hvíti' ledde kristnandet på Alltinget år 1000. År 1467 utkämpade Ólöf 'ríka' Loftsdóttir ett eget sjökrig mot engelska köpmän efter mordet på maken Björn 'ríki', och det norska arvsbrevet från Torsnes i Hardanger daterat 18 april 1409 knyter biskop Gottskálk 'grimmi' bakåt till Viking av Torsnes på 1180-talet.",
+    "chain": [
+     {
+      "id": "gissur_hviti",
+      "label": "Gissur hvíti (år 1000)"
+     },
+     {
+      "id": "viking_torsnes",
+      "label": "Torsnes (~1180 / 1409)"
+     },
+     {
+      "id": "olof_rika",
+      "label": "Ólöf 'ríka' (1467)"
+     },
+     {
+      "id": "bishop_gottskalk",
+      "label": "Biskop Gottskálk (1510)"
+     }
+    ],
+    "trace_mode": "multi",
+    "trace_ids": [
+     "gissur_hviti",
+     "bishop_isleifur",
+     "viking_torsnes",
+     "guttorm_torsnes",
+     "olof_rika",
+     "bjorn_riki_th",
+     "bishop_gottskalk"
+    ],
+    "trace_label": "Visa medeltida milstolpar på trädet",
+    "primary_id": "olof_rika"
+   },
+   {
+    "cat": "dynasties",
+    "num": "XV",
+    "title": "Skottdagen 1892 & 1964, de dubbla 59-årsekona och 7 november",
+    "text": "Kalendern ekar genom seklerna: på skottdagen 29 februari 1892 föddes Hallfríður Brynjólfsdóttir (och tvillingsystern Guðbjörg) på Broddanes, och exakt 72 år senare på skottdagen 29 februari 1964 förlovade sig Kjell Gustav och Marianne Svantesson. Juldagen 1865/1924 och 21 mars 1948/2007 bär dubbla 59-årsekon, och 7 november binder samman 1550 års halshuggning av Jón Arason med hans ättling Eyrún Anna Gunnarsdóttir 465 år senare.",
+    "chain": [
+     {
+      "id": "hallfridur_b",
+      "label": "Hallfríður (29 feb 1892)"
+     },
+     {
+      "id": "kjell_gustav_svantesson",
+      "label": "Kjell & Marianne (29 feb 1964)"
+     },
+     {
+      "id": "ragnheidur_j",
+      "label": "Juldagen 1924 (59 år)"
+     },
+     {
+      "id": "birgir",
+      "label": "21 mars (59 år)"
+     }
+    ],
+    "trace_mode": "multi",
+    "trace_ids": [
+     "hallfridur_b",
+     "kjell_gustav_svantesson",
+     "marianne_birgitta_svantesson",
+     "grimur_s",
+     "ragnheidur_j",
+     "jakob_anton",
+     "birgir",
+     "arnthor_g"
+    ],
+    "trace_label": "Visa kalenderekona på trädet",
+    "primary_id": "hallfridur_b"
+   },
+   {
+    "cat": "branches",
+    "num": "XVI",
+    "title": "Det sällsynta namnet Evert (år 1800) och 1920 års folkräkning",
+    "text": "Genom sex isländska folkräkningar i följd (1845 till 1920) löstes gåtan bakom kusinen Evert Ingjaldssons ovanliga förnamn: via morfar Hilmar Jensson på Seyðisfjörður går namnet i rak linje till Evert Jónsson (f. ca 1800 i Skagafjörður), vid en tid då bara två personer på hela Island bar namnet Evert. På Ingjalds andra ingifta gren hittades dessutom mormor Ásta Dagbjört Emilsdóttir (f. 1 mars 1919) i 1920 års folkräkning i det hushåll som skildrats i den isländska memoarklassikern Fátækt fólk.",
+    "chain": [
+     {
+      "id": "evert_jonsson_1800",
+      "label": "Evert Jónsson (ca 1800)"
+     },
+     {
+      "id": "hilmar_jensson_1914",
+      "label": "Hilmar Jensson (Seyðisfjörður)"
+     },
+     {
+      "id": "sigthrudur_hilmarsdottir",
+      "label": "Sigþrúður"
+     },
+     {
+      "id": "evert_ingjalds",
+      "label": "Evert Ingjaldsson"
+     }
+    ],
+    "trace_mode": "multi",
+    "trace_ids": [
+     "evert_jonsson_1800",
+     "evert_evertsson_1836",
+     "jens_evertsson_1864",
+     "hilmar_jensson_1914",
+     "sigthrudur_hilmarsdottir",
+     "evert_ingjalds",
+     "asta_dagbjort_emilsdottir"
+    ],
+    "trace_label": "Visa Evert-linjen på trädet",
+    "primary_id": "evert_jonsson_1800"
+   }
+  ],
+  "sources": {
+   "intro": "Denna utökade V13-utgåva kombinerar primärkällor från fyra länder (Island, Sverige, Frankrike och Norge): Riksarkivets skannade kyrkböcker (CC0 IIIF), Islands statliga folkräkningar (1703 till 1920), svenska och isländska dagstidningar, kyrkogårdsregister, församlingsavskrifter, akademiska publikationer och medeltida originaldiplom. Före ca 1300 bygger de isländska länkarna på Sturlunga saga, Landnámabók, Egils saga och Íslendingabóks standardiserade genealogi.",
+   "items": [
+    {
+     "name": "Riksarkivet (sok.riksarkivet.se, CC0 IIIF kyrkböcker)",
+     "scope": "Sverige 1762 till 1911 · Födelse-, vigsel-, död- och husförhörslängder",
+     "desc": "Direktlästa originaluppslag ur Levene, Sparlösa, Ryssby (H), Borgvik, Värmskog, Bro (S), Sillerud, Laxarby, Hedvig Eleonora, Solna, Maria Magdalena och SCB Adolf Fredrik 1911.",
+     "url": "https://sok.riksarkivet.se/"
+    },
+    {
+     "name": "Islands Nationalarkiv, Manntal (manntal.is)",
+     "scope": "Island 1703 till 1920 · Statliga folkräkningar",
+     "desc": "Direkt verifiering av 1703 och 1816 till 1920 års hushåll på Mýri, Skriðinsenni, Hornbrekka, Sandeyri, Kaðalstaðir, Staðarhóll (1855), Flekkudalur, Vopnafjörður, Álftanes och Sölvanes.",
+     "url": "https://manntal.is/"
+    },
+    {
+     "name": "Tímarit.is & Morgunblaðið (Landsbókasafn Íslands)",
+     "scope": "Island 1880 till 2026 · Tidningar & minnesord",
+     "desc": "Digitaliserade årgångar av Morgunblaðið, Dagur, Tíminn och DV med minnesord och jubileumsartiklar över släktgrenarna kring Birgir, Ásta, Einar Gunnarsson, Hafstað, Flekkdal, Herbert och Löve.",
+     "url": "https://timarit.is/"
+    },
+    {
+     "name": "Kungliga biblioteket, Svenska dagstidningar (tidningar.kb.se)",
+     "scope": "Sverige 1929 till 2021 · Dagens Nyheter m.fl.",
+     "desc": "Födelse-, förlovnings-, vigsel- och dödsannonser som verifierar Svantesson- och Hagberg-grenarna, Pro Patria-medaljen 1951, skottdagsförlovningen 1964 och bröllopet i Karlstads domkyrka 1965.",
+     "url": "https://tidningar.kb.se/"
+    },
+    {
+     "name": "SvenskaGravar, Gravar.se & Familjesidan",
+     "scope": "Sverige 1875 till 2026 · Gravregister & minnesord",
+     "desc": "Komplett kartläggning av familjegraven på världsarvet Skogskyrkogården (Kv 35 nr 700), Vallentuna kyrkogård (Kv 21 nr 068) samt Borgviks kyrkogård i Värmland.",
+     "url": "https://www.svenskagravar.se/"
+    },
+    {
+     "name": "Släktdata & Svenskt Porträttarkiv",
+     "scope": "Västergötland, Värmland, Småland & Stockholm · 1875 till 1950",
+     "desc": "Församlingsavskrifter för Sparlösa, Levene, Borgvik, Sillerud och Ryssby samt porträtt och biografier över Carl Eric och Dagmar Sofia Canholm.",
+     "url": "https://www.slaktdata.org/"
+    },
+    {
+     "name": "Franska nationalbiblioteket, IdRef, SUDOC & OUP",
+     "scope": "Frankrike & Belgien 1973 till 2026 · Akademiska primärkällor",
+     "desc": "Auktoritetsposter (IdRef, theses.fr, Rennes 2, Académie royale de Belgique) samt dedikation och förord i Jean-Manuel Roubineaus Fists of Glory (OUP, 2026) som belägger far André och bror Damien Roubineau.",
+     "url": "https://www.idref.fr/060364904"
+    },
+    {
+     "name": "Diplomatarium Islandicum & Diplomatarium Norvegicum",
+     "scope": "Island, Grönland & Norge 1350 till 1650 · Urkunder",
+     "desc": "Samtida diplom och tingsbrev från Hvalsey 1408, Torsnes i Hardanger 1409, biskop Jón Arason 1550, biskop Guðbrandur 1584 samt 1500- och 1600-talens lagmanslängder.",
+     "url": "https://timarit.is/"
+    },
+    {
+     "name": "Íslendingabók, Landnámabók & sagalitteraturen",
+     "scope": "Sagatid ca 765 till 1300 · Traditionell genealogi",
+     "desc": "Islands genealogiska stomme som knyter medeltidens biskops- och hövdingaätter (Skarðverjar, Haukdælir, Hrafn Sveinbjarnarson, Snorri Sturluson) bak till Egill Skallagrímsson och Björn buna.",
+     "url": "https://www.islendingabok.is/"
+    }
+   ]
+  }
+ },
+ "is": {
+  "categories": [
+   {
+    "id": "all",
+    "label": "Allt"
+   },
+   {
+    "id": "paths",
+    "label": "Ættarþræðir"
+   },
+   {
+    "id": "branches",
+    "label": "Nýjar ættkvíslir"
+   },
+   {
+    "id": "history",
+    "label": "Saga og Menning"
+   },
+   {
+    "id": "dynasties",
+    "label": "Læknar, Tónlist og Bergmál"
+   }
+  ],
+  "items": [
+   {
+    "cat": "paths",
+    "num": "I",
+    "title": "Allt að 79 þræðir til landnáms og 8 þræðir til Hvalseyjar 1408",
+    "text": "Stærðfræðileg greining á sameinuðu ættartré sýnir 14 aðskilda ættarþræði frá landnámsmönnunum Birni bunu, Gissuri hvíta (1000) og Ísleifi biskupi (1056) niður til Benjamins, Josefs, Evu og Alice, 20 þræði til Daniels og Emils Svantesson og hvorki meira né minna en 79 þræði til barnabarna Hauks Arnþórssonar á Hafstað-greininni. Brúðkaupið í Hvalseyjarkirkju á Grænlandi 1408 næst nú í gegnum 8 mismunandi ættarþræði.",
+    "chain": [
+     {
+      "id": "bjorn_buna",
+      "label": "Björn buna (um 765 · 14× til 79×)"
+     },
+     {
+      "id": "gissur_hviti",
+      "label": "Gissur hvíti (1000)"
+     },
+     {
+      "id": "thorsteinn_olafs",
+      "label": "Hvalsey 1408 (8×)"
+     },
+     {
+      "id": "benjamin",
+      "label": "Benjamin og systkinabörn"
+     }
+    ],
+    "trace_mode": "lineage",
+    "trace_ids": [
+     "thorsteinn_olafs"
+    ],
+    "trace_label": "Kveikja á öllum 8 þráðum frá 1408",
+    "primary_id": "thorsteinn_olafs"
+   },
+   {
+    "cat": "paths",
+    "num": "II",
+    "title": "Birgir, Ásta og Einar Gunnarsson mætast á miðöldum",
+    "text": "Með nýjum manntalskeðjum á Ströndum, í Ólafsfirði og Vopnafirði tengjast nú allar þrjár afa- og ömmulínurnar í sama miðaldaættartré: Birgir Jakobsson og Marselína Ásta Arnþórsdóttir eiga 86 sameiginlega skráða forfeður (næst Vatnsfjarðar-Kristín í 17. lið), Einar Gunnarsson og Ásta deila sömu 86 forfeðrum og Jakob Tryggvason og Ragnheiður Jónsdóttir mætast hjá Ragnheiði á rauðum sokkum.",
+    "chain": [
+     {
+      "id": "vatnsfjardar_kristin",
+      "label": "Vatnsfjarðar-Kristín (~1385)"
+     },
+     {
+      "id": "loftur_riki",
+      "label": "Loftur ríki (6× til 29×)"
+     },
+     {
+      "id": "birgir",
+      "label": "Birgir Jakobsson"
+     },
+     {
+      "id": "asta",
+      "label": "Ásta Arnþórsdóttir"
+     },
+     {
+      "id": "einar_g",
+      "label": "Einar Gunnarsson"
+     }
+    ],
+    "trace_mode": "multi",
+    "trace_ids": [
+     "vatnsfjardar_kristin",
+     "loftur_riki",
+     "birgir",
+     "asta",
+     "einar_g"
+    ],
+    "trace_label": "Sýna miðaldabrúna milli greinanna",
+    "primary_id": "vatnsfjardar_kristin"
+   },
+   {
+    "cat": "branches",
+    "num": "III",
+    "title": "Svantesson og Hagberg: 83 sænskir ættingjar aftur til 1762 í Värmland, Västergötland og Småland",
+    "text": "Með beinum heimildum úr kirkjubókum Riksarkivet (Levene, Sparlösa, Ryssby, Borgvik, Värmskog, Bro og Sillerud) telur sænska grein Mattiasar, Daniels og Emils Svantesson nú 83 staðfesta ættingja í átta kynslóðir: frá eðlisfræðidoktornum Kjell Gustav Svantesson og skólastjóra Sophiahemmet Marianne (f. Hagberg) aftur til Gustafs Valfrids og Valfrids Svantesson (einn af átta systkinum í Levene/Sparlösa), Smálands í Ryssby og alla leið til Svens Svenssonar og Karinar Larsdóttur (um 1762 til 1836) í Sillerud í Värmland.",
+    "chain": [
+     {
+      "id": "svante_andersson",
+      "label": "Svante Andersson (Sparlösa)"
+     },
+     {
+      "id": "valfrid_svantesson",
+      "label": "Valfrid (1877 til 1955)"
+     },
+     {
+      "id": "kjell_gustav_svantesson",
+      "label": "Kjell og Marianne (f. Hagberg)"
+     },
+     {
+      "id": "mattias_s",
+      "label": "Mattias"
+     },
+     {
+      "id": "daniel_s",
+      "label": "Daniel og Emil"
+     }
+    ],
+    "trace_mode": "multi",
+    "trace_ids": [
+     "svante_andersson",
+     "brita_sofia_johansdotter",
+     "valfrid_svantesson",
+     "hilma_gustava_svantesson",
+     "gustav_v_svantesson",
+     "kjell_gustav_svantesson",
+     "marianne_birgitta_svantesson",
+     "johan_julius_hagberg",
+     "karl_johan_hagberg",
+     "mattias_s",
+     "daniel_s",
+     "emil_s"
+    ],
+    "trace_label": "Sýna alla Svantesson- og Hagberg-greinina",
+    "primary_id": "valfrid_svantesson"
+   },
+   {
+    "cat": "branches",
+    "num": "IV",
+    "title": "Tveir íslenskir landsliðsfyrirliðar í ættinni: Aron Einar og Arnór Þór",
+    "text": "Rannsókn á föður Ingu Maríu Svantesson, Einari Gunnarssyni (f. 1951 á Akureyri), opnaði 170 staðfesta ættingja aftur til 12. aldar. Einar er elsti sonur Gunnars Magnúsar Jónssonar og hálfbróðir handboltakappans Gunnars Magnúsar Malmquist ('Gunna Mall'), föður bæði Arons Einars Gunnarssonar (fyrirliða knattspyrnulandsliðsins á EM 2016 og HM 2018) og Arnórs Þórs Gunnarssonar (fyrirliða handboltalandsliðsins), sem og hálfbróðir útvarpskonunnar Valdísar Regínu Gunnarsdóttur.",
+    "chain": [
+     {
+      "id": "gunnar_magnus_jonsson",
+      "label": "Gunnar Magnús (1933)"
+     },
+     {
+      "id": "einar_g",
+      "label": "Einar Gunnarsson"
+     },
+     {
+      "id": "gunnar_magnus_malmquist_g",
+      "label": "Gunni Mall"
+     },
+     {
+      "id": "aron_einar_g",
+      "label": "Aron Einar og Arnór Þór"
+     }
+    ],
+    "trace_mode": "multi",
+    "trace_ids": [
+     "gunnar_magnus_jonsson",
+     "einar_g",
+     "inga_maria",
+     "daniel_s",
+     "emil_s",
+     "gunnar_magnus_malmquist_g",
+     "aron_einar_g",
+     "arnor_thor_g",
+     "valdis_regina_g"
+    ],
+    "trace_label": "Sýna grein Einars Gunnarssonar",
+    "primary_id": "aron_einar_g"
+   },
+   {
+    "cat": "branches",
+    "num": "V",
+    "title": "Roubineau-greinin í Frakklandi og Brussel",
+    "text": "Í helgun og formála nýrrar bókar Jeans-Manuels Roubineau, Fists of Glory (Oxford University Press, okt. 2026), eru staðfestir faðir hans André Roubineau ('un authentique athlète') og yngri bróðir hans Damien Roubineau. Jean-Manuel (f. 1973, fornaldarsagnfræðingur við Rennes 2 og ULB í Brussel, handhafi Prix Joseph Gantrelle 2026) og Ragnheiður B. Roubineau (framkvæmdastjóri siðaregludeildar ráðherraráðs ESB) tengja saman frönsku og íslensku greinina hjá Evu og Alice.",
+    "chain": [
+     {
+      "id": "andre_roubineau",
+      "label": "André Roubineau"
+     },
+     {
+      "id": "damien_roubineau",
+      "label": "Damien Roubineau"
+     },
+     {
+      "id": "jean_manuel",
+      "label": "Jean-Manuel og Ragnheiður"
+     },
+     {
+      "id": "eva_r",
+      "label": "Eva og Alice"
+     }
+    ],
+    "trace_mode": "multi",
+    "trace_ids": [
+     "andre_roubineau",
+     "damien_roubineau",
+     "jean_manuel",
+     "ragnheidur_b",
+     "eva_r",
+     "alice_r"
+    ],
+    "trace_label": "Sýna Roubineau-greinina í trénu",
+    "primary_id": "jean_manuel"
+   },
+   {
+    "cat": "branches",
+    "num": "VI",
+    "title": "Fyrsti ráðherra Íslands Hannes Hafstein, Einar Kvaran og fyrsta matreiðslubókin",
+    "text": "Í gegnum Hildi Hafstað (móður Ragnheiðar Hafstað og Þórkötlu Hauksdóttur) opnast ein kunnasta embættis- og menningarætt landsins: Sigurður Hersteinn Hafstað sendiherra, rithöfundurinn Einar Hjörleifsson Kvaran, fyrsti ráðherra Íslands og þjóðskáldið Hannes Hafstein (1861 til 1922), Helgi Guðmundsson Thordersen biskup, Magnús Stephensen konferensráð, Marta María Holter (höfundur fyrstu íslensku matreiðslubókarinnar 1800) og Ólafur Stephensen stiftamtmaður (1731 til 1812).",
+    "chain": [
+     {
+      "id": "olafur_stephensen",
+      "label": "Ólafur stiftamtmaður (1731)"
+     },
+     {
+      "id": "hannes_hafstein",
+      "label": "Hannes Hafstein (1861)"
+     },
+     {
+      "id": "einar_hjorleifsson_kvaran",
+      "label": "Einar Kvaran"
+     },
+     {
+      "id": "sigurdur_hersteinn_hafstad",
+      "label": "Sigurður sendiherra"
+     },
+     {
+      "id": "hildur_hafstad",
+      "label": "Hildur Hafstað"
+     }
+    ],
+    "trace_mode": "multi",
+    "trace_ids": [
+     "olafur_stephensen",
+     "marta_maria_holter",
+     "helgi_gudmundsson_thordersen",
+     "hannes_hafstein",
+     "einar_hjorleifsson_kvaran",
+     "sigurdur_hersteinn_hafstad",
+     "hildur_hafstad",
+     "ragnheidur_hauks",
+     "thorkatla_hauks"
+    ],
+    "trace_label": "Sýna Hafstað-, Hafstein- og Kvaran-greinina",
+    "primary_id": "hannes_hafstein"
+   },
+   {
+    "cat": "history",
+    "num": "VII",
+    "title": "Jón Arason biskup (1550), Guðbrandsbiblía (1584) og 400 ár af prentlist",
+    "text": "Tveir af þekktustu biskupum Íslandssögunnar bætast nú við beinar forfeðralínur: Jón Arason Hólabiskup (sem flutti fyrstu prentsmiðjuna til landsins og var hálshöggvinn 7. nóvember 1550 ásamt sonunum Ara og Birni) og Guðbrandur Þorláksson sem prentaði Guðbrandsbiblíu 1584. Þremur öldum síðar héldu forfeður Herberts Haraldssonar prentarfinum áfram í Reykjavík: Torfi Þorgrímsson (Félagsprentsmiðjan), Sigmundur Guðmundsson (fyrsta vélprentvélin 1879) og Herbert Mackenzie Sigmundsson (Herbertsprent 1929).",
+    "chain": [
+     {
+      "id": "biskup_jon_arason",
+      "label": "Jón Arason biskup (d. 1550)"
+     },
+     {
+      "id": "bishop_gudbrandur_thorlaksson",
+      "label": "Guðbrandur biskup (1584)"
+     },
+     {
+      "id": "sigmundur_gudmundsson_prentari",
+      "label": "Sigmundur (1879)"
+     },
+     {
+      "id": "herbert_mackenzie_sigmundsson",
+      "label": "Herbertsprent (1929)"
+     },
+     {
+      "id": "herbert_h",
+      "label": "Herbert Haraldsson"
+     }
+    ],
+    "trace_mode": "multi",
+    "trace_ids": [
+     "biskup_jon_arason",
+     "ari_jonsson_logmadur",
+     "sera_bjorn_jonsson_melstadur",
+     "bishop_gudbrandur_thorlaksson",
+     "torfi_thorgrimsson_prentari",
+     "sigmundur_gudmundsson_prentari",
+     "herbert_mackenzie_sigmundsson",
+     "herbert_h"
+    ],
+    "trace_label": "Sýna biskupana og prentarana",
+    "primary_id": "bishop_gudbrandur_thorlaksson"
+   },
+   {
+    "cat": "history",
+    "num": "VIII",
+    "title": "Fyrirmynd Snæfríðar Íslandssólar, Guðrún frá Lundi, Fjallaskáld og Nonni",
+    "text": "Bókmenntasagan fléttast um allt tréð: á Ólafsfjarðarlínu Birgis Jakobssonar er Þórdís Jónsdóttir í Bræðratungu (1671 til 1741), hin sögulega fyrirmynd Snæfríðar Íslandssólar í Íslandsklukku Halldórs Laxness. Á föðurætt barna Guðnýjar Maríu eru rithöfundurinn Guðrún frá Lundi (Dalalíf) og Jónas Þorbergsson (fyrsti útvarpsstjóri RÚV), og á grein Einars Gunnarssonar tengir Hallbjarnarstaða-Sveinn við Kristján Jónsson Fjallaskáld og Jón Sveinsson ('Nonna').",
+    "chain": [
+     {
+      "id": "thordis_jonsdottir_braedratunga",
+      "label": "Þórdís ('Snæfríður', 1671)"
+     },
+     {
+      "id": "kristjan_jonsson_fjallaskald",
+      "label": "Fjallaskáld (1842)"
+     },
+     {
+      "id": "jon_sveinsson_nonni",
+      "label": "Nonni (1857)"
+     },
+     {
+      "id": "jonina_arnadottir",
+      "label": "Jónína (systir Guðrúnar frá Lundi)"
+     }
+    ],
+    "trace_mode": "multi",
+    "trace_ids": [
+     "thordis_jonsdottir_braedratunga",
+     "kristjan_jonsson_fjallaskald",
+     "jon_sveinsson_nonni",
+     "jonina_arnadottir",
+     "jon_helgi_thorbergsson"
+    ],
+    "trace_label": "Sýna bókmenntapersónur í trénu",
+    "primary_id": "thordis_jonsdottir_braedratunga"
+   },
+   {
+    "cat": "branches",
+    "num": "IX",
+    "title": "Undir sama þaki 1855: Staðarhóll, Flekkdal og dansk-íslenska Löve-ættin",
+    "text": "Manntalið 1855 á Staðarhóli í Dalasýslu sýnir ótrúlega tilviljun: þar bjó tveggja ára Sigmundur Guðmundsson (forfaðir Herberts Haraldssonar) í sama bæ og tólf ára María Guðrún Marísdóttir (formóðir Marinós Flekkdals Einarssonar), meira en öld áður en systurnar Hallfríður og Valgerður giftust þeim. Manntölin leystu einnig uppruna millinafnsins Flekkdal (frá Flekkudal í Kjós) og röktu 21 forföður í dansk-íslensku Löve-ættinni (vitavörður á Hornbjargi, fjórir prestar í röð og grasafræðingurinn Áskell Löve).",
+    "chain": [
+     {
+      "id": "sigmundur_gudmundsson_prentari",
+      "label": "Sigmundur (Staðarhóll 1855)"
+     },
+     {
+      "id": "maria_gudrun_marisdottir",
+      "label": "María Guðrún (Staðarhóll 1855)"
+     },
+     {
+      "id": "einar_jonsson_flekkudalur",
+      "label": "Flekkudalur í Kjós"
+     },
+     {
+      "id": "marino_e",
+      "label": "Marinó Flekkdal"
+     },
+     {
+      "id": "sophus_carl_love",
+      "label": "Löve-ættin"
+     }
+    ],
+    "trace_mode": "multi",
+    "trace_ids": [
+     "sigmundur_gudmundsson_prentari",
+     "maria_gudrun_marisdottir",
+     "einar_jonsson_flekkudalur",
+     "marino_e",
+     "herbert_h",
+     "laufey_elisabet_love",
+     "sophus_carl_love"
+    ],
+    "trace_label": "Sýna Staðarhóls-, Flekkdal- og Löve-þræði",
+    "primary_id": "marino_e"
+   },
+   {
+    "cat": "dynasties",
+    "num": "X",
+    "title": "800 ár af læknislist og hjúkrun: Hrafn, Kristnesspítali, Sophiahemmet og Karólínska",
+    "text": "Óslitin lækna- og hjúkrunarhefð teygir sig yfir átta aldir og tvö lönd: frá Hrafni Sveinbjarnarsyni (~1200) og grasalækninum Ingjaldi Jónssyni á Mýri (1793 til 1883) um hjúkrunarkonurnar Hallfríði Brynjólfsdóttur (1918) og Valgerði Guðmundsdóttur, yfirlækninn Brynjar Valdimarsson á Kristnesspítala, Marianne Svantesson skólastjóra Sophiahemmet og Sverri Bergmann lækni allt til Birgis Jakobssonar (forstjóra Karólínska og landlæknis Íslands).",
+    "chain": [
+     {
+      "id": "hrafn_sveinbj",
+      "label": "Hrafn (~1200)"
+     },
+     {
+      "id": "ingjaldur_jonsson_1793",
+      "label": "Ingjaldur (1793)"
+     },
+     {
+      "id": "hallfridur_b",
+      "label": "Hallfríður (1918)"
+     },
+     {
+      "id": "brynjar_valdimarsson",
+      "label": "Dr. Brynjar"
+     },
+     {
+      "id": "marianne_birgitta_svantesson",
+      "label": "Marianne Svantesson"
+     },
+     {
+      "id": "birgir",
+      "label": "Birgir Jakobsson"
+     }
+    ],
+    "trace_mode": "multi",
+    "trace_ids": [
+     "sveinbjorn_bard",
+     "hrafn_sveinbj",
+     "ingjaldur_jonsson_1793",
+     "hallfridur_b",
+     "valgerdur_g",
+     "brynjar_valdimarsson",
+     "marianne_birgitta_svantesson",
+     "sverrir_bergmann",
+     "birgir"
+    ],
+    "trace_label": "Sýna lækna- og hjúkrunarkeðjuna",
+    "primary_id": "hrafn_sveinbj"
+   },
+   {
+    "cat": "dynasties",
+    "num": "XI",
+    "title": "1.100 ár af skáldum, óperusöngvurum og tónlistarframleiðendum",
+    "text": "Frá Egli Skallagrímssyni og Snorra Sturlusyni um Jón Maríuskáld, Staðarhóls-Pál, barokkskáldið séra Stefán Ólafsson í Vallanesi, rithöfundinn Guðbjörgu á Broddanesi og ítalskmenntaða tenórinn Árna Jónsson beint til tónlistarmannanna Sigfúsar Eiríks Arnþórssonar, Arnþórs Birgissonar og Benjamins Arnthorssonar.",
+    "chain": [
+     {
+      "id": "egill_skallagrimsson",
+      "label": "Egill (~910)"
+     },
+     {
+      "id": "stadarhols_pall",
+      "label": "Staðarhóls-Páll"
+     },
+     {
+      "id": "arni_jonsson_songvari",
+      "label": "Árni tenór"
+     },
+     {
+      "id": "arnthor",
+      "label": "Arnþór"
+     },
+     {
+      "id": "benjamin",
+      "label": "Benjamin"
+     }
+    ],
+    "trace_mode": "multi",
+    "trace_ids": [
+     "egill_skallagrimsson",
+     "snorri_sturluson",
+     "jon_mariuskald",
+     "stadarhols_pall",
+     "gudbjorg_sigridur_j",
+     "arni_jonsson_songvari",
+     "sigfus_e",
+     "arnthor",
+     "benjamin"
+    ],
+    "trace_label": "Sýna öll skáld og tónlistarmenn",
+    "primary_id": "egill_skallagrimsson"
+   },
+   {
+    "cat": "paths",
+    "num": "XII",
+    "title": "Fimm þræðir til Jóns ríka á Mýri og fjórar systkinabarnabrýr",
+    "text": "Manntöl sýna fimmfaldan ættarþráð (5×) frá Jóni ríka Halldórssyni og Guðnýju Brandsdóttur á Mýri í Bárðardal í gegnum fjögur börn þeirra. Jafnframt fundust fjögur systkinabarna- og þremenningahjónabönd í 19. aldar línum: Haukur og Nanna (1917), Jón og Helga (Látur), Jónas og Emelía (Steindyr) auk þremenninganna Gríms og Ragnheiðar (Strandir) og Jakobs og Önnu (Hornbrekka).",
+    "chain": [
+     {
+      "id": "jon_riki_h",
+      "label": "Jón ríki og Guðný (5×)"
+     },
+     {
+      "id": "ingjaldur_j",
+      "label": "Ingjaldur Jónsson"
+     },
+     {
+      "id": "haukur_i",
+      "label": "Haukur og Nanna"
+     },
+     {
+      "id": "arnthor_g",
+      "label": "Arnþór og María Helga"
+     }
+    ],
+    "trace_mode": "multi",
+    "trace_ids": [
+     "jon_riki_h",
+     "gudny_b_1734",
+     "helgi_jonsson",
+     "sigurveig_s",
+     "ingjaldur_j",
+     "haukur_i",
+     "nanna_g",
+     "arnthor_g",
+     "maria_h"
+    ],
+    "trace_label": "Sýna fimmfalda þráðinn á Mýri",
+    "primary_id": "jon_riki_h"
+   },
+   {
+    "cat": "history",
+    "num": "XIII",
+    "title": "Hraunundrið í Reykjahlíð 1729 og Krosshús í Flatey á Skjálfanda",
+    "text": "Einar Jónsson og Guðrún Erlendsdóttir bjuggu í Reykjahlíð í Mývatnseldum (1724 til 1729) þegar hraunið klofnaði utan við timburkirkjuna á Óbrynnishólma. Tveimur öldum síðar ólu Guðmundur Karl Jónsson og María Jónasdóttir upp átta börn í Krosshúsum í Flatey á Skjálfanda, með greinum til Akureyrar, Vestmannaeyja og Alþingis.",
+    "chain": [
+     {
+      "id": "einar_jonsson",
+      "label": "Reykjahlíð 1729"
+     },
+     {
+      "id": "gudmundur_karl",
+      "label": "Krosshús, Flatey"
+     },
+     {
+      "id": "marja_helga",
+      "label": "María Helga"
+     },
+     {
+      "id": "arnthor_g",
+      "label": "Arnþór Guðmundsson"
+     }
+    ],
+    "trace_mode": "multi",
+    "trace_ids": [
+     "einar_jonsson",
+     "gudrun_erlends",
+     "gudmundur_karl",
+     "maria_jonasdottir",
+     "marja_helga",
+     "arnthor_g"
+    ],
+    "trace_label": "Sýna Reykjahlíð og Flatey",
+    "primary_id": "einar_jonsson"
+   },
+   {
+    "cat": "history",
+    "num": "XIV",
+    "title": "Alþingi árið 1000, stríð Ólafar ríku 1467 og Torsnesbréfið 1409",
+    "text": "Gissur hvíti leiddi kristnitökuna á Alþingi árið 1000. Árið 1467 háði Ólöf ríka Loftsdóttir hernað gegn enskum kaupmönnum eftir víg Björns ríka, og norska erfðabréfið frá Torsnes í Harðangri 18. apríl 1409 tengir Gottskálk biskup grimma aftur til Víkings á Torsnes um 1180.",
+    "chain": [
+     {
+      "id": "gissur_hviti",
+      "label": "Gissur hvíti (1000)"
+     },
+     {
+      "id": "viking_torsnes",
+      "label": "Torsnes (~1180 / 1409)"
+     },
+     {
+      "id": "olof_rika",
+      "label": "Ólöf ríka (1467)"
+     },
+     {
+      "id": "bishop_gottskalk",
+      "label": "Gottskálk biskup (1510)"
+     }
+    ],
+    "trace_mode": "multi",
+    "trace_ids": [
+     "gissur_hviti",
+     "bishop_isleifur",
+     "viking_torsnes",
+     "guttorm_torsnes",
+     "olof_rika",
+     "bjorn_riki_th",
+     "bishop_gottskalk"
+    ],
+    "trace_label": "Sýna miðaldavörður í trénu",
+    "primary_id": "olof_rika"
+   },
+   {
+    "cat": "dynasties",
+    "num": "XV",
+    "title": "Hlaupársdagur 1892 og 1964, 59 ára bergmálin og 7. nóvember",
+    "text": "Almanakið bergmálar yfir aldirnar: á hlaupársdag 29. febrúar 1892 fæddust tvíburasysturnar Hallfríður og Guðbjörg á Broddanesi, og nákvæmlega 72 árum síðar á hlaupársdag 29. febrúar 1964 trúlofuðust Kjell Gustav og Marianne Svantesson. Jóladagur 1865/1924 og 21. mars 1948/2007 bera tvö 59 ára bergmál, og 7. nóvember tengir aftöku Jóns Arasonar 1550 við afkomanda hans Eyrúnu Önnu Gunnarsdóttur 465 árum síðar.",
+    "chain": [
+     {
+      "id": "hallfridur_b",
+      "label": "Hallfríður (29. feb. 1892)"
+     },
+     {
+      "id": "kjell_gustav_svantesson",
+      "label": "Kjell og Marianne (29. feb. 1964)"
+     },
+     {
+      "id": "ragnheidur_j",
+      "label": "Jóladagur 1924 (59 ár)"
+     },
+     {
+      "id": "birgir",
+      "label": "21. mars (59 ár)"
+     }
+    ],
+    "trace_mode": "multi",
+    "trace_ids": [
+     "hallfridur_b",
+     "kjell_gustav_svantesson",
+     "marianne_birgitta_svantesson",
+     "grimur_s",
+     "ragnheidur_j",
+     "jakob_anton",
+     "birgir",
+     "arnthor_g"
+    ],
+    "trace_label": "Sýna dagsetningabergmálin",
+    "primary_id": "hallfridur_b"
+   },
+   {
+    "cat": "branches",
+    "num": "XVI",
+    "title": "Sjaldgæfa nafnið Evert (1800) og manntalið 1920",
+    "text": "Í gegnum sex íslensk manntöl í röð (1845 til 1920) var rakin saga nafnsins Everts Ingjaldssonar: um afa hans Hilmar Jensson á Seyðisfirði gengur nafnið beint til Everts Jónssonar (f. um 1800 í Skagafirði), á tíma þegar aðeins tveir menn á öllu Íslandi báru nafnið Evert. Á annarri tengdagrein Ingjalds fannst Ásta Dagbjört Emilsdóttir (f. 1. mars 1919) í manntalinu 1920 á heimili Emils Petersens og Guðnýjar sem lýst er í Fátæku fólki Tryggva Emilssonar.",
+    "chain": [
+     {
+      "id": "evert_jonsson_1800",
+      "label": "Evert Jónsson (um 1800)"
+     },
+     {
+      "id": "hilmar_jensson_1914",
+      "label": "Hilmar Jensson (Seyðisfjörður)"
+     },
+     {
+      "id": "sigthrudur_hilmarsdottir",
+      "label": "Sigþrúður"
+     },
+     {
+      "id": "evert_ingjalds",
+      "label": "Evert Ingjaldsson"
+     }
+    ],
+    "trace_mode": "multi",
+    "trace_ids": [
+     "evert_jonsson_1800",
+     "evert_evertsson_1836",
+     "jens_evertsson_1864",
+     "hilmar_jensson_1914",
+     "sigthrudur_hilmarsdottir",
+     "evert_ingjalds",
+     "asta_dagbjort_emilsdottir"
+    ],
+    "trace_label": "Sýna Evert-línuna í trénu",
+    "primary_id": "evert_jonsson_1800"
+   }
+  ],
+  "sources": {
+   "intro": "Þessi stækkaða V13-útgáfa byggir á frumheimildum frá fjórum löndum (Íslandi, Svíþjóð, Frakklandi og Noregi): skönnuðum sænskum kirkjubókum Riksarkivet (CC0 IIIF), íslenskum manntölum (1703 til 1920), blöðum, kirkjugarðaskrám, sóknarbókum og fornbréfum. Fyrir u.þ.b. 1300 byggja íslensk tengsl á Sturlungu, Landnámabók, Egils sögu og ættfræðigrunni Íslendingabókar.",
+   "items": [
+    {
+     "name": "Riksarkivet (sok.riksarkivet.se, sænskar kirkjubækur)",
+     "scope": "Svíþjóð 1762 til 1911 · Fæðingar-, giftingar- og sóknarbækur",
+     "desc": "Beinar uppsláttir úr frumritum kirkjubóka í Levene, Sparlösa, Ryssby, Borgvik, Värmskog, Bro, Sillerud, Laxarby, Hedvig Eleonora, Solna, Maria Magdalena og Adolf Fredrik 1911.",
+     "url": "https://sok.riksarkivet.se/"
+    },
+    {
+     "name": "Þjóðskjalasafn Íslands, Manntalsvefurinn (manntal.is)",
+     "scope": "Ísland 1703 til 1920 · Opinber manntöl",
+     "desc": "Bein staðfesting á manntölum 1703 og 1816 til 1920 á Mýri, Skriðinsenni, Hornbrekku, Sandeyri, Kaðalstöðum, Staðarhóli (1855), Flekkudal, Vopnafirði, Álftanesi og Sölvanesi.",
+     "url": "https://manntal.is/"
+    },
+    {
+     "name": "Tímarit.is og Morgunblaðið (Landsbókasafn Íslands)",
+     "scope": "Ísland 1880 til 2026 · Blöð og minningargreinar",
+     "desc": "Stafræn blöð (Morgunblaðið, Dagur, Tíminn, DV) með ítarlegum minningargreinum um ættir Birgis, Ástu, Einars Gunnarssonar, Hafstað, Flekkdal, Herberts og Löve.",
+     "url": "https://timarit.is/"
+    },
+    {
+     "name": "Konunglega bókasafnið í Svíþjóð (tidningar.kb.se)",
+     "scope": "Svíþjóð 1929 til 2021 · Dagens Nyheter o.fl.",
+     "desc": "Fæðingar-, trúlofunar-, giftingar- og dánartilkynningar sem staðfesta Svantesson- og Hagberg-greinarnar, Pro Patria-heiðursmerkið 1951 og brúðkaupið í Karlstad 1965.",
+     "url": "https://tidningar.kb.se/"
+    },
+    {
+     "name": "SvenskaGravar, Gravar.se og Familjesidan",
+     "scope": "Svíþjóð 1875 til 2026 · Kirkjugarðaskrár",
+     "desc": "Heildaryfirlit yfir fjölskyldugrafreiti á Skogskyrkogården (Kv 35 nr 700), Vallentuna og Borgvik í Värmland.",
+     "url": "https://www.svenskagravar.se/"
+    },
+    {
+     "name": "Släktdata og Svenskt Porträttarkiv",
+     "scope": "Västergötland, Värmland, Småland og Stokkhólmur",
+     "desc": "Kirkjubókauppskriftir frá Sparlösa, Levene, Borgvik, Sillerud og Ryssby ásamt æviágripum og myndum af Carl Eric og Dagmar Sofiu Canholm.",
+     "url": "https://www.slaktdata.org/"
+    },
+    {
+     "name": "Franskar háskóla- og bókasafnsheimildir (IdRef, SUDOC, OUP)",
+     "scope": "Frakkland og Belgía 1973 til 2026 · Frumheimildir",
+     "desc": "Opinberar fræðiskrár (IdRef, theses.fr, Rennes 2, Académie royale de Belgique) ásamt helgun og formála Fists of Glory (OUP, 2026) eftir Jean-Manuel Roubineau.",
+     "url": "https://www.idref.fr/060364904"
+    },
+    {
+     "name": "Íslenskt og norskt fornbréfasafn (DI & DN)",
+     "scope": "Ísland, Grænland og Noregur 1350 til 1650",
+     "desc": "Samtímaheimildir frá Hvalsey 1408, Torsnes í Harðangri 1409, Jóni Arasyni biskupi 1550, Guðbrandi biskupi 1584 og lögréttumannaæviskrám.",
+     "url": "https://timarit.is/"
+    },
+    {
+     "name": "Íslendingabók, Landnámabók og Íslendingasögur",
+     "scope": "Þjóðveldisöld um 765 til 1300 · Hefðbundin ættfræði",
+     "desc": "Ættfræðistofn Íslands sem tengir miðaldahöfðingja og biskupa (Skarðverja, Haukdæli, Hrafn Sveinbjarnarson, Snorra Sturluson) aftur til Egils Skallagrímssonar og Björns bunu.",
+     "url": "https://www.islendingabok.is/"
+    }
+   ]
+  }
+ }
+}
